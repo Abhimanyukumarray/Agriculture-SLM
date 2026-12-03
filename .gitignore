@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Model files
+models/*
+!models/.gitkeep
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+frontend/dist/
+project-files.txt
